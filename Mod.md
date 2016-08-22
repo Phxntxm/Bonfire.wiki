@@ -102,3 +102,5 @@ Adds a rule to this server's list of rules
 Deletes a specific rule from the list of rules, based on the number provided
 If no number is provided, the rules will be printed for you, and the bot will ask you which number to delete
 ```
+
+### End Subcommands ###
