@@ -20,8 +20,6 @@ Links up the picarto user provided with your discord account
 Unlinks the saved picarto user from  your discord account
 ```
 
-### End Subcommands ###
-
 `notify`
 
 ```
