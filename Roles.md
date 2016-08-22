@@ -4,7 +4,7 @@
 Provide all roles available on this server
 ```
 
-### Subcommands ### 
+### Subcommands ###
 
 `remove [members]`
 
