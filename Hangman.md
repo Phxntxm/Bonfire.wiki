@@ -12,8 +12,7 @@ You can either provide a letter, or attempt a guess at the whole phrase.
 `(start|create)`
 
 ```
-This is used to create a new hangman game. The bot may not have permission to delete messages
-So it will PM you and ask for the phrase you want. The phrase needs to be under 30 characters
+This is used to create a new hangman game based on a randomly chosen phrase
 ```
 
 `(stop|delete|remove|end)`
